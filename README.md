@@ -141,3 +141,9 @@ The menus are in English or Spanish, following MinUI's `Profile/language.conf`.
 - FB2 in Windows-1251 (Cyrillic) is read as Windows-1252.
 - `.cbr` (RAR) comics are not supported: only `.cbz`.
 - Comic pages aren't decoded ahead, so each page turn waits for its decode.
+
+## License
+
+NekoReader (c) 2026 David Colmenero (D_Skywalk).
+
+Released under the GNU General Public License v3.0: see [LICENSE](LICENSE). The Atkinson Hyperlegible Next, Crimson Pro and Literata fonts in `fonts/` are under the SIL Open Font License (each `*-OFL.txt`).
